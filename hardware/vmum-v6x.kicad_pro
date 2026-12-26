@@ -1,0 +1,1889 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.2,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 2,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.2,
+          "height": 0.5,
+          "width": 0.5
+        },
+        "silk_line_width": 0.15,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.15,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.2,
+          "corner_smoothing": 2,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.2,
+          "min_island_area": 10.0,
+          "min_thickness": 0.2,
+          "pad_connection": 2,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.15,
+          "thermal_relief_spoke_width": 0.2
+        }
+      },
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
+      "drc_exclusions": [
+        [
+          "length_out_of_range|160700000|95300000|74e96d74-295d-4d86-8b87-f538e0af8338|b0ec886b-f463-485b-8de6-6b50548233f4",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|165500000|100350000|0384bddb-95dc-4ed8-9375-b9cded9680bf|7a622df9-14eb-49c1-99f8-58cceb10e54b",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|165500000|98850000|462ee6e8-fa8e-481a-9505-43e2777aae53|7a622df9-14eb-49c1-99f8-58cceb10e54b",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|165500000|99600000|c8288aea-bf8b-463b-8990-d4c6a2125cab|7a622df9-14eb-49c1-99f8-58cceb10e54b",
+          ""
+        ],
+        [
+          "track_dangling|155000000|89750000|cf20c42b-9d5b-4f1e-89d9-b2ba9d8febfa|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "warning",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "ignore",
+        "malformed_courtyard": "ignore",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
+        "skew_out_of_range": "ignore",
+        "solder_mask_bridge": "ignore",
+        "starved_thermal": "error",
+        "text_height": "ignore",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "error",
+        "track_not_centered_on_via": "warning",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "ignore",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.1016,
+        "min_connection": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.254,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.15,
+        "min_text_height": 1.0,
+        "min_text_thickness": 0.15,
+        "min_through_hole_diameter": 0.15,
+        "min_track_width": 0.1016,
+        "min_via_annular_width": 0.075,
+        "min_via_diameter": 0.3,
+        "solder_mask_to_copper_clearance": 0.09,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": false,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": false,
+          "td_ontrackend": true,
+          "td_onvia": false
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [
+        0.0,
+        0.125,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 40,
+          "corner_style": 1,
+          "max_amplitude": 0.8,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.3
+        }
+      },
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.27,
+          "drill": 0.1
+        },
+        {
+          "diameter": 0.3,
+          "drill": 0.15
+        }
+      ],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": "v0.1"
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [
+      [
+        "multiple_net_names|1917700|406400|c8ab255f-7b0e-4172-baea-6e6c10bdb5ad|fe81f550-d0d0-4bd7-b6db-266cfa6d43b5|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "multiple_net_names|6934200|1841500|1214b539-d841-4b98-bacf-56b511300cc0|1190232f-5d25-40b3-9454-4a071e0f0875|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "multiple_net_names|6934200|1841500|6674a368-d051-4725-9b60-818470c42c31|1190232f-5d25-40b3-9454-4a071e0f0875|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "multiple_net_names|6934200|2413000|8bbb5396-a351-4aa8-8195-e3304ef19396|8f854f00-2a61-4b6c-a09c-0b3daec85835|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "multiple_net_names|6934200|2413000|ad182a6f-6e66-4333-96d6-b31f3ad0d133|8f854f00-2a61-4b6c-a09c-0b3daec85835|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "multiple_net_names|749300|1600200|813757b5-1d8a-4e6a-99f2-5428881334c7|cd6bc317-0c23-4a2e-8197-f81c7f6f59c3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "no_connect_connected|2476500|1371600|860f60b9-ea7b-42a1-92bc-aa97108ec0d8|313396c8-ed7a-4d09-95d2-5ffe51be03e0|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|",
+        "Daha sonra bağlamayı düşüneceğim."
+      ],
+      [
+        "no_connect_connected|2857500|1727200|77071c4a-9f14-4ce7-a7b3-277f396e6dc1|313396c8-ed7a-4d09-95d2-5ffe51be03e0|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|",
+        "Daha sonra bağlamayı düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|1143000|492cd299-f5f9-48cf-a066-85aa303b1627|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|1143000|b1af6656-7e80-4905-87dc-4b3d28dca301|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|1168400|44aa4a98-fc96-46d1-a378-11e5ccaf20d4|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|1168400|bc49d1f1-c52d-4293-8e03-2ac21b1f51f5|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|965200|ad5380c0-2d00-431d-8375-b8e02fa1658a|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3187700|965200|f6ad91a5-5464-4447-a89d-4372a79c1dc5|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|3543300|1168400|ad399663-0f84-40a5-bc23-30341f0c8fa4|5b44333a-1ca2-4a52-b597-71d15cf71fb1|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "pin_to_pin|965200|901700|a0919f6b-030b-4f8e-80cc-493dac3f2626|3ae8b347-d9b7-4977-8a98-d917f9caa79c|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|1587500|723900|14bb0384-0f4b-4a92-b198-6dd718dc3ec9|eb539af4-0ca7-4e4c-90b5-359325c919a5|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|2159000|2400300|d0f9529d-7cff-402d-814a-8eb7accd1f14|7785d807-5b1b-41c7-9e7a-baa0077ceeb2|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        ""
+      ],
+      [
+        "same_local_global_label|2159000|2463800|d0f9529d-7cff-402d-814a-8eb7accd1f14|7785d807-5b1b-41c7-9e7a-baa0077ceeb2|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|2946400|1562100|310a59bc-ee19-4390-85ef-1d2f0cab5888|03110e75-4a26-419d-9c61-bed5eee4f2d8|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|3124200|1663700|2d10b33c-71ca-466a-ae08-fcb9f5cc89a8|c8b3d5e0-c564-44f8-8f60-990978880c59|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|3175000|4064000|059486b6-c148-4540-ba54-0d97679ccb3f|abf84b2e-8fe5-4076-91c1-b75d944dbe98|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/f7184fea-6199-47bb-b386-fe93611a7fba|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|3365500|990600|0cd4b6be-49d7-4767-ae6d-5bbcf543b82e|c34d24be-833d-4960-b1b4-a9bc1dad3e6e|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/0f7bd806-eb41-4188-96ed-d2e205d8b847|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|3746500|635000|9bcbdd44-7d56-4521-ae20-08fa5359d12a|a3cda47a-a417-4439-b9cd-ff3d7c7e66a6|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ],
+      [
+        "same_local_global_label|635000|1562100|0471c385-8618-40f4-807d-c0e9a7c38cc6|fb1631d3-1393-46bd-9af4-a0c9f5fd39dd|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesi düşüneceğim"
+      ],
+      [
+        "same_local_global_label|635000|1587500|0471c385-8618-40f4-807d-c0e9a7c38cc6|fb1631d3-1393-46bd-9af4-a0c9f5fd39dd|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/4431e270-524b-4460-87fc-d139e09ac6d3|/0fdf7fbf-82f8-46b6-a241-5b69fd868db6/8b89c64f-f11a-4e69-aafb-909425c6bc91",
+        "Şematik düzenlemesini düşüneceğim."
+      ]
+    ],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "error",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "vmum-v6x.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.125,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.27,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.125,
+        "tuning_profile": "",
+        "via_diameter": 0.3,
+        "via_drill": 0.15,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "3.3V",
+        "pcb_color": "rgb(255, 128, 128)",
+        "priority": 21,
+        "schematic_color": "rgb(221, 133, 0)",
+        "tuning_profile": "",
+        "wire_width": 24
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "3.3VA",
+        "pcb_color": "rgb(255, 128, 128)",
+        "priority": 20,
+        "schematic_color": "rgb(132, 132, 0)",
+        "tuning_profile": "",
+        "wire_width": 24
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "3.3V_SENSORS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 19,
+        "schematic_color": "rgb(0, 194, 0)",
+        "tuning_profile": "",
+        "wire_width": 24
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "5V",
+        "pcb_color": "rgb(255, 0, 0)",
+        "priority": 23,
+        "schematic_color": "rgb(194, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 24
+      },
+      {
+        "name": "Analog",
+        "pcb_color": "rgb(247, 150, 70)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "CAN",
+        "pcb_color": "rgb(118, 147, 60)",
+        "priority": 11,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "CRYSTAL",
+        "pcb_color": "rgb(255, 255, 255)",
+        "priority": 9,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "ETH_RMII",
+        "pcb_color": "rgb(255, 229, 153)",
+        "priority": 17,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "SE_50",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "GND",
+        "pcb_color": "rgb(128, 128, 128)",
+        "priority": 22,
+        "schematic_color": "rgb(0, 0, 0)",
+        "tuning_profile": "",
+        "wire_width": 24
+      },
+      {
+        "name": "GPIO",
+        "pcb_color": "rgb(255, 255, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "I2C",
+        "pcb_color": "rgb(221, 217, 196)",
+        "priority": 15,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "SDMMC",
+        "pcb_color": "rgb(217, 150, 148)",
+        "priority": 16,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "SE_50",
+        "wire_width": 6
+      },
+      {
+        "name": "SENSOR1",
+        "pcb_color": "rgb(0, 176, 240)",
+        "priority": 7,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SENSOR2",
+        "pcb_color": "rgb(112, 48, 160)",
+        "priority": 6,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SENSOR3",
+        "pcb_color": "rgb(0, 176, 80)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SENSOR4",
+        "pcb_color": "rgb(192, 0, 0)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "SPI",
+        "pcb_color": "rgb(146, 208, 80)",
+        "priority": 12,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "TRACE",
+        "pcb_color": "rgb(217, 217, 217)",
+        "priority": 10,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "SE_50"
+      },
+      {
+        "name": "Timer",
+        "pcb_color": "rgb(252, 213, 180)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "UART",
+        "pcb_color": "rgb(197, 217, 241)",
+        "priority": 13,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "USART",
+        "pcb_color": "rgb(83, 141, 213)",
+        "priority": 14,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "USB",
+        "pcb_color": "rgb(196, 215, 155)",
+        "priority": 18,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 6
+      },
+      {
+        "name": "VBUS_SENSE",
+        "pcb_color": "rgb(196, 215, 155)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "V_RTC_BAT",
+        "pcb_color": "rgb(181, 101, 167)",
+        "priority": 8,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": {},
+    "netclass_assignments": {
+      "/MCU - IOs/16_MHZ_IN": [
+        "CRYSTAL"
+      ],
+      "/MCU - IOs/16_MHZ_OUT": [
+        "CRYSTAL"
+      ],
+      "/MCU - IOs/32KHZ_IN": [
+        "CRYSTAL"
+      ],
+      "/MCU - IOs/32KHZ_OUT": [
+        "CRYSTAL"
+      ],
+      "/MCU - IOs/ADC3_3V3": [
+        "Analog"
+      ],
+      "/MCU - IOs/ADC3_6V6": [
+        "Analog"
+      ],
+      "/MCU - IOs/BUZZER_1": [
+        "Timer"
+      ],
+      "/MCU - IOs/CAN1_RX": [
+        "CAN"
+      ],
+      "/MCU - IOs/CAN1_TX": [
+        "CAN"
+      ],
+      "/MCU - IOs/CAN2_RX": [
+        "CAN"
+      ],
+      "/MCU - IOs/CAN2_TX": [
+        "CAN"
+      ],
+      "/MCU - IOs/ETH_CRS_DV": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_MDC": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_MDIO": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_POWER_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/ETH_REF_CLK": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_RXD0": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_RXD1": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_TXD0": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_TXD1": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/ETH_TX_EN": [
+        "ETH_RMII"
+      ],
+      "/MCU - IOs/FMU_CAP1": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH1": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH2": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH3": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH4": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH5": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH6": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH7": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_CH8": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_PPM_INPUT": [
+        "Timer"
+      ],
+      "/MCU - IOs/FMU_SAFETY_SWITCH_IN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/FMU_SWCLK": [
+        "TRACE"
+      ],
+      "/MCU - IOs/FMU_SWDIO": [
+        "TRACE"
+      ],
+      "/MCU - IOs/FMU_nSAFETY_SWITCH_LED_OUT": [
+        "GPIO"
+      ],
+      "/MCU - IOs/HEATER": [
+        "Timer"
+      ],
+      "/MCU - IOs/HW_REV_SENSE": [
+        "Analog"
+      ],
+      "/MCU - IOs/HW_VER_REV_DRIVE": [
+        "GPIO"
+      ],
+      "/MCU - IOs/HW_VER_SENSE": [
+        "Analog"
+      ],
+      "/MCU - IOs/I2C1_SCL_BASE_GPS1_MAG_LED_PM1": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C1_SDA_BASE_GPS1_MAG_LED_PM1": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C2_DRDY1_BMP388": [
+        "GPIO"
+      ],
+      "/MCU - IOs/I2C2_SCL_BASE_GPS2_MAG_LED_PM2": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C2_SDA_BASE_GPS2_MAG_LED_PM2": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C3_SCL_BASE_MS5611_BARBED_EXTERNAL1": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C3_SDA_BASE_MS5611_BARBED_EXTERNAL1": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C4_SCL_FMU": [
+        "I2C"
+      ],
+      "/MCU - IOs/I2C4_SDA_FMU": [
+        "I2C"
+      ],
+      "/MCU - IOs/NFC_GPIO": [
+        "GPIO"
+      ],
+      "/MCU - IOs/PD15(PH11)": [
+        "GPIO"
+      ],
+      "/MCU - IOs/PE2{slash}(TRACECLK)": [
+        "TRACE"
+      ],
+      "/MCU - IOs/PG6": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SCALED_V5": [
+        "Analog"
+      ],
+      "/MCU - IOs/SCALED_VDD_3V3_SENSORS1": [
+        "Analog"
+      ],
+      "/MCU - IOs/SCALED_VDD_3V3_SENSORS2": [
+        "Analog"
+      ],
+      "/MCU - IOs/SCALED_VDD_3V3_SENSORS3": [
+        "Analog"
+      ],
+      "/MCU - IOs/SCALED_VDD_3V3_SENSORS4": [
+        "Analog"
+      ],
+      "/MCU - IOs/SDMMC2_CLK": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SDMMC2_CMD": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SDMMC2_D0": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SDMMC2_D1": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SDMMC2_D2": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SDMMC2_D3": [
+        "SDMMC"
+      ],
+      "/MCU - IOs/SPI1_DRDY1_ICM20602": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI1_MISO_SENSOR1_ICM20602": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI1_MOSI_SENSOR1_ICM20602": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI1_SCK_SENSOR1_ICM20602": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI1_nCS1_ICM20602": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI2_DRDY2_ISM330_INT2": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI2_MISO_SENSOR2_ISM330": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI2_MOSI_SENSOR2_ISM330": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI2_SCK_SENSOR2_ISM330": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI2_nCS1_ISM330": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI3_DRDY2_BMI088_INT3_GYRO": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI3_MISO_SENSOR3_BMI088": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI3_MOSI_SENSOR3_BMI088": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI3_SCK_SENSOR3_BMI088": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI3_nCS1_BMI088_ACCEL": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI3_nCS2_BMI088_GYRO": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI5_MISO_FRAM": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI5_MOSI_FRAM": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI5_SCK_FRAM": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI5_nCS1_FRAM": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI6_DRDY1_EXTERNAL1": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI6_DRDY2_EXTERNAL1": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI6_MISO_EXTERNAL1": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI6_MOSI_EXTERNAL1": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI6_SCK_EXTERNAL1{slash}(SWO)": [
+        "SPI"
+      ],
+      "/MCU - IOs/SPI6_nCS1_EXTERNAL1": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI6_nCS2_EXTERNAL1": [
+        "GPIO"
+      ],
+      "/MCU - IOs/SPI6_nRESET_EXTERNAL1": [
+        "GPIO"
+      ],
+      "/MCU - IOs/UART4_RX": [
+        "UART"
+      ],
+      "/MCU - IOs/UART4_TX": [
+        "UART"
+      ],
+      "/MCU - IOs/UART5_CTS_TELEM2": [
+        "UART"
+      ],
+      "/MCU - IOs/UART5_RTS_TELEM2": [
+        "UART"
+      ],
+      "/MCU - IOs/UART5_RX_TELEM2": [
+        "UART"
+      ],
+      "/MCU - IOs/UART5_TX_TELEM2": [
+        "UART"
+      ],
+      "/MCU - IOs/UART7_CTS_TELEM1": [
+        "UART"
+      ],
+      "/MCU - IOs/UART7_RTS_TELEM1": [
+        "UART"
+      ],
+      "/MCU - IOs/UART7_RX_TELEM1": [
+        "UART"
+      ],
+      "/MCU - IOs/UART7_TX_TELEM1": [
+        "UART"
+      ],
+      "/MCU - IOs/UART8_RX_GPS2": [
+        "UART"
+      ],
+      "/MCU - IOs/UART8_TX_GPS2": [
+        "UART"
+      ],
+      "/MCU - IOs/USART1_RX_GPS1": [
+        "USART"
+      ],
+      "/MCU - IOs/USART1_TX_GPS1": [
+        "USART"
+      ],
+      "/MCU - IOs/USART2_CTS_TELEM3": [
+        "USART"
+      ],
+      "/MCU - IOs/USART2_RTS_TELEM3": [
+        "USART"
+      ],
+      "/MCU - IOs/USART2_RX_TELEM3": [
+        "USART"
+      ],
+      "/MCU - IOs/USART2_TX_TELEM3": [
+        "USART"
+      ],
+      "/MCU - IOs/USART3_RX_DEBUG": [
+        "USART"
+      ],
+      "/MCU - IOs/USART3_TX_DEBUG": [
+        "USART"
+      ],
+      "/MCU - IOs/USART6_RX_FROM_IO__RC_INPUT": [
+        "USART"
+      ],
+      "/MCU - IOs/USART6_TX_TO_IO__NC": [
+        "USART"
+      ],
+      "/MCU - IOs/USB_D_N": [
+        "USB"
+      ],
+      "/MCU - IOs/USB_D_P": [
+        "USB"
+      ],
+      "/MCU - IOs/VBUS_SENSE": [
+        "VBUS_SENSE"
+      ],
+      "/MCU - IOs/VDD_3V3_SD_CARD_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_3V3_SENSORS1_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_3V3_SENSORS2_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_3V3_SENSORS3_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_3V3_SENSORS4_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_3V3_SPEKTRUM_POWER_EN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_5V_HIPOWER_nEN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_5V_HIPOWER_nOC": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_5V_PERIPH_nEN": [
+        "GPIO"
+      ],
+      "/MCU - IOs/VDD_5V_PERIPH_nOC": [
+        "GPIO"
+      ],
+      "/MCU - IOs/nARMED{slash}(TRACED3)": [
+        "TRACE"
+      ],
+      "/MCU - IOs/nLED_BLUE{slash}(TRACED2)": [
+        "TRACE"
+      ],
+      "/MCU - IOs/nLED_GREEN{slash}(TRACED1)": [
+        "TRACE"
+      ],
+      "/MCU - IOs/nLED_RED{slash}(TRACED0)": [
+        "TRACE"
+      ],
+      "/MCU - IOs/nPOWER_IN_A": [
+        "GPIO"
+      ],
+      "/MCU - IOs/nPOWER_IN_B": [
+        "GPIO"
+      ],
+      "/MCU - IOs/nPOWER_IN_C": [
+        "GPIO"
+      ],
+      "/Power Management/VDD_5V_FMU": [
+        "5V"
+      ],
+      "/Power Management/VDD_5V_SENSORS": [
+        "5V"
+      ],
+      "/SPIX_SYNC": [
+        "Timer"
+      ]
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "3.3V",
+        "pattern": "FMU_VDD_3V3"
+      },
+      {
+        "netclass": "3.3VA",
+        "pattern": "FMU_VDDA_3V3"
+      },
+      {
+        "netclass": "V_RTC_BAT",
+        "pattern": "V_RTC_BAT"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "VDD_5V_IN"
+      },
+      {
+        "netclass": "3.3V",
+        "pattern": "VDD_3V3_SD_CARD"
+      },
+      {
+        "netclass": "V_RTC_BAT",
+        "pattern": "Net-(BT1-+)"
+      },
+      {
+        "netclass": "SENSOR1",
+        "pattern": "VDD_3V3_SENSORS1"
+      },
+      {
+        "netclass": "SENSOR2",
+        "pattern": "VDD_3V3_SENSORS2"
+      },
+      {
+        "netclass": "SENSOR3",
+        "pattern": "VDD_3V3_SENSORS3"
+      },
+      {
+        "netclass": "SENSOR4",
+        "pattern": "VDD_3V3_SENSORS4"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "gerber/",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": false
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": false,
+      "name": "",
+      "sort_asc": true,
+      "sort_field": "Reference"
+    },
+    "bus_aliases": {
+      "CAN1": [
+        "CAN1_TX",
+        "CAN1_RX"
+      ],
+      "CAN2": [
+        "CAN2_TX",
+        "CAN2_RX"
+      ],
+      "DEBUG": [
+        "USART3_TX_DEBUG",
+        "USART3_RX_DEBUG",
+        "FMU_SWCLK",
+        "FMU_SWDIO",
+        "SPI6_SCK_EXTERNAL1/(SWO)",
+        "NFC_GPIO",
+        "PD15(PH11)",
+        "FMU_nRST"
+      ],
+      "ETHERNET": [
+        "ETH_REF_CLK",
+        "ETH_RXD1",
+        "ETH_MDC",
+        "ETH_TXD0",
+        "ETH_POWER_EN",
+        "ETH_CRS_DV",
+        "ETH_RXD0",
+        "ETH_MDIO",
+        "ETH_TXD1",
+        "ETH_TX_EN"
+      ],
+      "I2C1": [
+        "I2C1_SCL_BASE_GPS1_MAG_LED_PM1",
+        "I2C1_SDA_BASE_GPS1_MAG_LED_PM1"
+      ],
+      "I2C2": [
+        "I2C2_SCL_BASE_GPS2_MAG_LED_PM2",
+        "I2C2_SDA_BASE_GPS2_MAG_LED_PM2",
+        "I2C2_DRDY1_BMP388"
+      ],
+      "I2C3": [
+        "I2C3_SCL_BASE_MS5611_BARBED_EXTERNAL1",
+        "I2C3_SDA_BASE_MS5611_BARBED_EXTERNAL1"
+      ],
+      "I2C4": [
+        "I2C4_SCL_FMU",
+        "I2C4_SDA_FMU"
+      ],
+      "SAFETY": [
+        "FMU_SAFETY_SWITCH_IN",
+        "FMU_nSAFETY_SWITCH_LED_OUT",
+        "nARMED/(TRACED3)"
+      ],
+      "SCALED_VDD": [
+        "SCALED_V5",
+        "SCALED_VDD_3V3_SENSORS1",
+        "SCALED_VDD_3V3_SENSORS2",
+        "SCALED_VDD_3V3_SENSORS3",
+        "SCALED_VDD_3V3_SENSORS4"
+      ],
+      "SDMMC2": [
+        "SDMMC2_CLK",
+        "SDMMC2_CMD",
+        "SDMMC2_D0",
+        "SDMMC2_D1",
+        "SDMMC2_D2",
+        "SDMMC2_D3"
+      ],
+      "SERVO": [
+        "FMU_CH1",
+        "FMU_CH2",
+        "FMU_CH3",
+        "FMU_CH4",
+        "FMU_CH5",
+        "FMU_CH6",
+        "FMU_CH7",
+        "FMU_CH8"
+      ],
+      "SPARE": [
+        "SPARE09",
+        "SPARE10",
+        "SPARE11",
+        "SPARE12",
+        "SPARE14",
+        "SPARE15"
+      ],
+      "SPI1": [
+        "SPI1_SCK_SENSOR1_ICM20602",
+        "SPI1_MISO_SENSOR1_ICM20602",
+        "SPI1_MOSI_SENSOR1_ICM20602",
+        "SPI1_nCS1_ICM20602",
+        "SPI1_DRDY1_ICM20602"
+      ],
+      "SPI2": [
+        "SPI2_SCK_SENSOR2_ISM330",
+        "SPI2_MISO_SENSOR2_ISM330",
+        "SPI2_MOSI_SENSOR2_ISM330",
+        "SPI2_nCS1_ISM330",
+        "SPI2_DRDY2_ISM330_INT2"
+      ],
+      "SPI3": [
+        "SPI3_SCK_SENSOR3_BMI088",
+        "SPI3_MISO_SENSOR3_BMI088",
+        "SPI3_MOSI_SENSOR3_BMI088",
+        "SPI3_nCS1_BMI088_ACCEL",
+        "SPI3_nCS2_BMI088_GYRO",
+        "SPI3_DRDY2_BMI088_INT3_GYRO"
+      ],
+      "SPI4": [
+        "SPI4_SCK_SENSOR4_BMM150",
+        "SPI4_MISO_SENSOR4_BMM150",
+        "SPI4_MOSI_SENSOR4_BMM150",
+        "SPI4_nCS1_BMM150",
+        "SPI4_DRDY1_BMM150_DRDY"
+      ],
+      "SPI5": [
+        "SPI5_SCK_FRAM",
+        "SPI5_MISO_FRAM",
+        "SPI5_MOSI_FRAM",
+        "SPI5_nCS1_FRAM"
+      ],
+      "SPI6": [
+        "SPI6_SCK_EXTERNAL1/(SWO)",
+        "SPI6_MISO_EXTERNAL1",
+        "SPI6_MOSI_EXTERNAL1",
+        "SPI6_nCS1_EXTERNAL1",
+        "SPI6_nCS2_EXTERNAL1",
+        "SPI6_DRDY1_EXTERNAL1",
+        "SPI6_DRDY2_EXTERNAL1",
+        "SPI6_nRESET_EXTERNAL1"
+      ],
+      "SWD": [
+        "FMU_SWCLK",
+        "FMU_SWDIO",
+        "FMU_nRST"
+      ],
+      "TELEM1": [
+        "UART7_TX_TELEM1",
+        "UART7_RX_TELEM1",
+        "UART7_CTS_TELEM1",
+        "UART7_RTS_TELEM1"
+      ],
+      "TELEM2": [
+        "UART5_TX_TELEM2",
+        "UART5_RX_TELEM2",
+        "UART5_CTS_TELEM2",
+        "UART5_RTS_TELEM2"
+      ],
+      "TELEM3": [
+        "USART2_TX_TELEM3",
+        "USART2_RX_TELEM3",
+        "USART2_CTS_TELEM3",
+        "USART2_RTS_TELEM3"
+      ],
+      "TRACE": [
+        "PE2/(TRACECLK)",
+        "nLED_RED/(TRACED0)",
+        "nLED_GREEN/(TRACED1)",
+        "nLED_BLUE/(TRACED2)",
+        "nARMED/(TRACED3)"
+      ],
+      "UART4": [
+        "UART4_TX",
+        "UART4_RX"
+      ],
+      "UART5": [
+        "UART5_TX_TELEM2",
+        "UART5_RX_TELEM2",
+        "UART5_CTS_TELEM2",
+        "UART5_RTS_TELEM2"
+      ],
+      "UART5_TELEM2": [
+        "UART5_TX_TELEM2",
+        "UART5_RX_TELEM2",
+        "UART5_CTS_TELEM2",
+        "UART5_RTS_TELEM2"
+      ],
+      "UART7": [
+        "UART7_TX_TELEM1",
+        "UART7_RX_TELEM1",
+        "UART7_CTS_TELEM1",
+        "UART7_RTS_TELEM1"
+      ],
+      "UART7_TELEM1": [
+        "UART7_TX_TELEM1",
+        "UART7_RX_TELEM1",
+        "UART7_CTS_TELEM1",
+        "UART7_RTS_TELEM1"
+      ],
+      "UART8": [
+        "UART8_TX_GPS2",
+        "UART8_RX_GPS2"
+      ],
+      "UART8_GPS2": [
+        "UART8_TX_GPS2",
+        "UART8_RX_GPS2"
+      ],
+      "USART1": [
+        "USART1_TX_GPS1",
+        "USART1_RX_GPS1"
+      ],
+      "USART1_GPS1": [
+        "USART1_TX_GPS1",
+        "USART1_RX_GPS1"
+      ],
+      "USART2": [
+        "USART2_TX_TELEM3",
+        "USART2_RX_TELEM3",
+        "USART2_CTS_TELEM3",
+        "USART2_RTS_TELEM3"
+      ],
+      "USART2_TELEM3": [
+        "USART2_TX_TELEM3",
+        "USART2_RX_TELEM3",
+        "USART2_CTS_TELEM3",
+        "USART2_RTS_TELEM3"
+      ],
+      "USART3": [
+        "USART3_TX_DEBUG",
+        "USART3_RX_DEBUG"
+      ],
+      "USART3_DEBUG": [
+        "USART3_TX_DEBUG",
+        "USART3_RX_DEBUG"
+      ],
+      "USART6": [
+        "USART6_TX_TO_IO__NC",
+        "USART6_RX_FROM_IO__RC_INPUT"
+      ],
+      "USART6_RC": [
+        "USART6_TX_TO_IO__NC",
+        "USART6_RX_FROM_IO__RC_INPUT"
+      ],
+      "USB": [
+        "VBUS_SENSE",
+        "USB_D_N",
+        "USB_D_P"
+      ],
+      "VDD_3V3_EN": [
+        "VDD_3V3_SENSORS1_EN",
+        "VDD_3V3_SENSORS2_EN",
+        "VDD_3V3_SENSORS3_EN",
+        "VDD_3V3_SENSORS4_EN",
+        "VDD_3V3_SD_CARD_EN"
+      ],
+      "VDD_3V3_SENSORS_EN": [
+        "VDD_3V3_SENSORS1_EN",
+        "VDD_3V3_SENSORS2_EN",
+        "VDD_3V3_SENSORS3_EN",
+        "VDD_3V3_SENSORS4_EN"
+      ],
+      "nPOWER_IN": [
+        "nPOWER_IN_A",
+        "nPOWER_IN_B",
+        "nPOWER_IN_C"
+      ]
+    },
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 2,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "net_format_name": "",
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "vmum-v6x.kicad_sch",
+        "name": "vmum-v6x",
+        "uuid": "0fdf7fbf-82f8-46b6-a241-5b69fd868db6"
+      }
+    ],
+    "used_designators": "#FLG1-10,#PWR1-104,#SYM1,BT1-3,C1-62,D1-4,FB1-5,FID1-6,H1-6,J1-5,MT1,NT1,Q1-3,R1-61,SW1-2,TP1-78,U1-12,Y1-2",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "0fdf7fbf-82f8-46b6-a241-5b69fd868db6",
+      "vmum-v6x"
+    ],
+    [
+      "7c353e4c-da7f-4f01-af48-87e2d1a59ed1",
+      "Pixhawk Autopilot Bus (X1)"
+    ],
+    [
+      "f7184fea-6199-47bb-b386-fe93611a7fba",
+      "MCU - IOs"
+    ],
+    [
+      "4431e270-524b-4460-87fc-d139e09ac6d3",
+      "Sensors"
+    ],
+    [
+      "8b89c64f-f11a-4e69-aafb-909425c6bc91",
+      "Power Management"
+    ],
+    [
+      "0f7bd806-eb41-4188-96ed-d2e205d8b847",
+      "Memory"
+    ],
+    [
+      "be0b4da7-de5c-4c45-8556-7d025ba8a1f2",
+      "Pixhawk Autopilot Bus (X2)"
+    ],
+    [
+      "ddb6929a-3413-4e7d-adef-462886db8925",
+      "Misc - Holes, Fiducials"
+    ]
+  ],
+  "text_variables": {
+    "mcu": "[4] Microcontroller",
+    "memory": "[7] Memory",
+    "misc": "[9] Misc - Holes, Fiducials",
+    "power": "[6] Power Management",
+    "sensors": "[5] Sensors",
+    "x1": "[2] PAB - X1",
+    "x2": "[8] PAB - X2"
+  },
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5502500,
+            "diff_pair_gap": 0,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 150000
+          },
+          {
+            "bottom_reference_layer": "In3.Cu",
+            "delay": 6827600,
+            "diff_pair_gap": 0,
+            "signal_layer": "In2.Cu",
+            "top_reference_layer": "In1.Cu",
+            "width": 150000
+          },
+          {
+            "bottom_reference_layer": "In6.Cu",
+            "delay": 6827600,
+            "diff_pair_gap": 0,
+            "signal_layer": "In5.Cu",
+            "top_reference_layer": "In4.Cu",
+            "width": 150000
+          },
+          {
+            "bottom_reference_layer": "UNDEFINED",
+            "delay": 5502500,
+            "diff_pair_gap": 0,
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In6.Cu",
+            "width": 150000
+          }
+        ],
+        "profile_name": "SE_50",
+        "target_impedance": 50.0,
+        "type": 0,
+        "via_overrides": [
+          {
+            "delay": 0,
+            "signal_layer_from": "In6.Cu",
+            "signal_layer_to": "B.Cu",
+            "via_layer_from": "In6.Cu",
+            "via_layer_to": "B.Cu"
+          },
+          {
+            "delay": 0,
+            "signal_layer_from": "In5.Cu",
+            "signal_layer_to": "In6.Cu",
+            "via_layer_from": "In5.Cu",
+            "via_layer_to": "In6.Cu"
+          },
+          {
+            "delay": 0,
+            "signal_layer_from": "In2.Cu",
+            "signal_layer_to": "In5.Cu",
+            "via_layer_from": "In2.Cu",
+            "via_layer_to": "In5.Cu"
+          },
+          {
+            "delay": 0,
+            "signal_layer_from": "In1.Cu",
+            "signal_layer_to": "In2.Cu",
+            "via_layer_from": "In1.Cu",
+            "via_layer_to": "In2.Cu"
+          },
+          {
+            "delay": 0,
+            "signal_layer_from": "F.Cu",
+            "signal_layer_to": "In1.Cu",
+            "via_layer_from": "F.Cu",
+            "via_layer_to": "In1.Cu"
+          },
+          {
+            "delay": 0,
+            "signal_layer_from": "F.Cu",
+            "signal_layer_to": "B.Cu",
+            "via_layer_from": "F.Cu",
+            "via_layer_to": "B.Cu"
+          }
+        ],
+        "via_prop_delay": 0
+      }
+    ]
+  }
+}

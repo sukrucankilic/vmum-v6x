@@ -1,0 +1,269 @@
+(footprint "InvenSense_LGA-10_2x2mm_P0.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "2x2x0.8mm LGA-10L")
+	(tags "LGA PQFN50P200X200X85-10N ICP-20100")
+	(property "Reference" "REF**"
+		(at 1.175 -2.135 0)
+		(layer "F.SilkS")
+		(uuid "967e8733-2b21-4b02-b8a4-cf66717a9005")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "InvenSense_LGA-10_2x2mm_P0.5mm"
+		(at 11.335 2.135 0)
+		(layer "F.Fab")
+		(uuid "420601e1-58bd-4971-978b-136cf5afb674")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.scribd.com/document/895941573/An-000140-PCB-Design-Guidelines-for-TDK-InvenSense-Pressure-Sensors-v1-6"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2b9ac7c-f45f-45e4-974e-84c709a70d46")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b81d3bb-e37d-4d73-b685-a5d48174dbfd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(solder_mask_margin 0.1)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.075 -1.075)
+		(end -1.075 -0.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0ebe5fa7-6450-4331-8682-a181286fff18")
+	)
+	(fp_line
+		(start -1.075 1.075)
+		(end -1.075 0.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "226d42d4-4413-4266-9f96-94f15c4d7094")
+	)
+	(fp_line
+		(start -1 -1.075)
+		(end -1.075 -1.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0bbc861c-92a2-4067-a9ae-b31f3f9999fb")
+	)
+	(fp_line
+		(start -1 1.075)
+		(end -1.075 1.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4acb7190-b467-4ef8-85a6-44cb5e455c50")
+	)
+	(fp_line
+		(start 1 -1.075)
+		(end 1.075 -1.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0e956d70-894b-4364-9cbd-77dfb5f1a2b5")
+	)
+	(fp_line
+		(start 1 1.075)
+		(end 1.075 1.075)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21a09d1e-0c6b-4393-994d-f8a5ba4831e0")
+	)
+	(fp_line
+		(start 1.075 -1.075)
+		(end 1.075 -0.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9cc79fdb-cbc2-4e23-abf1-c74f42a9dcc1")
+	)
+	(fp_line
+		(start 1.075 1.075)
+		(end 1.075 0.75)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "281f0352-24c8-4e68-b40c-c04579133e0f")
+	)
+	(fp_circle
+		(center -1.5 -0.25)
+		(end -1.375 -0.25)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ccf1299c-54aa-4dd5-a4f5-fb3ab9eb1c10")
+	)
+	(fp_rect
+		(start -1.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "07c67d95-43f3-415e-97b6-22e45d3e6ffd")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "78cd7115-1d4e-4ffb-8ec4-13c1c3b877e6")
+	)
+	(fp_line
+		(start 1 -1)
+		(end -1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "77e1e493-b7c0-4248-af3a-74845fcce4d2")
+	)
+	(fp_line
+		(start 1 1)
+		(end -1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e9c75e45-5a75-465a-8f59-70fd42173640")
+	)
+	(fp_line
+		(start 1 1)
+		(end 1 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8efd19a5-8831-4b6a-bf56-78f536b63251")
+	)
+	(pad "1" smd rect
+		(at -0.7875 -0.25 90)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "be0463d4-588e-4b06-8da3-e5288ff6fb07")
+	)
+	(pad "2" smd rect
+		(at -0.7875 0.25 90)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "35601722-046f-46bf-bedd-ff3e7b269bf1")
+	)
+	(pad "3" smd rect
+		(at -0.5 0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0e938dd7-7da7-43fc-8385-09a7f0cf5aba")
+	)
+	(pad "4" smd rect
+		(at 0 0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a91129be-f05a-4099-93b2-2169bccb0631")
+	)
+	(pad "5" smd rect
+		(at 0.5 0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e1e40d6b-3ced-4327-861a-770921acc07d")
+	)
+	(pad "6" smd rect
+		(at 0.7875 0.25 90)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "506b5ae8-a721-45b5-8db5-3b1cca569e5f")
+	)
+	(pad "7" smd rect
+		(at 0.7875 -0.25 90)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d2f21d6a-fcbb-4531-a355-aa360400f69f")
+	)
+	(pad "8" smd rect
+		(at 0.5 -0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "92d0ccef-3f7b-4ba9-b58e-3c3adceebb94")
+	)
+	(pad "9" smd rect
+		(at 0 -0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7a3113e8-4684-4edc-b9a0-a5cc84662257")
+	)
+	(pad "10" smd rect
+		(at -0.5 -0.7875)
+		(size 0.25 0.325)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "635db545-05f2-4110-a4d9-5356144b87a9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3dmodels/InvenSense_LGA-10_2x2mm_P0.5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -180)
+		)
+	)
+)
